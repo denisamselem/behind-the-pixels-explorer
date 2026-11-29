@@ -21,7 +21,7 @@ There's nothing to install or build. The whole explorer is a single self-contain
 ```bash
 git clone https://github.com/denisamselem/behind-the-pixels-explorer.git
 cd behind-the-pixels-explorer
-open behind-the-pixel-explorer.html   # macOS; or just double-click the file
+open behind-the-pixels-explorer.html   # macOS; or just double-click the file
 ```
 
 It works offline in any modern browser.
